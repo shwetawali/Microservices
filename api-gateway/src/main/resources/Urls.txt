@@ -1,0 +1,18 @@
+Inventory Service
+http://localhost:8080/api/inventory/3
+
+Order Service
+http://localhost:8081/api/order/1
+
+Naming server
+http://localhost:8761
+
+New urls after configuring Api-Gateway
+http://localhost:8765/inventory-service/api/inventory/3
+http://localhost:8765/order-service/api/order/1
+
+INFO [inventory-service,d95af70e5f89c68e33ee5688c352250c,65270daaf872d19d]
+
+
+Docker cmd to run zipkin
+docker run -p 9411:9411 openzipkin/zipkin:2.23
